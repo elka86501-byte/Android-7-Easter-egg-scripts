@@ -1,0 +1,3 @@
+ adb shell am start -n com.android.egg/.neko.NekoActivationActivity
+teleport_cats
+adb backup / adb restore
