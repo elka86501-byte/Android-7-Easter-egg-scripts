@@ -1,0 +1,1 @@
+system("adb shell am start -n com.android.egg/.neko.NekoActivationActivity")
