@@ -1,1 +1,12 @@
+
+#!/usr/bin/env ruby
+
+puts "Launching the Neko easter egg..."
+result = system("adb shell am start -n com.android.egg/.neko.NekoActivationActivity")
+
+if result
+  puts "Done. Check your phone screen."
+else
+  puts "It didn't work. Make sure the device is connected and USB debugging is enabled."
+end
 system("adb shell am start -n com.android.egg/.neko.NekoActivationActivity")
